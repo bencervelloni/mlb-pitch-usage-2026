@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Share of Arsenal: 2026 MLB pitches</title>
+<meta name="description" content="Every 2026 MLB pitcher's pitches ranked by usage, whiff rate, hard-hit rate and xBA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 2 60 60%22%3E%3Crect y=%222%22 width=%2260%22 height=%2260%22 rx=%2213%22 fill=%22%23fff%22/%3E%3Cpath fill=%22%23000%22 d=%22M45.1 48.7L42.9 50.7L40.4 52.4L37.8 53.7L34.9 54.6L31.9 55.2L28.9 55.4L25.9 55.2L22.9 54.6L19.9 53.6L17.2 52.2L14.6 50.4L12.3 48.3L10.2 46.0L8.5 43.3L7.1 40.5L6.1 37.5L5.5 34.3L5.3 31.1L5.5 27.9L6.1 24.8L7.2 21.7L8.6 18.8L10.5 16.0L12.6 13.6L15.1 11.4L17.9 9.6L20.8 8.1L24.0 7.0L27.3 6.4L30.6 6.1L34.0 6.3L37.3 7.0L40.5 8.1L43.6 9.5L46.4 11.4L49.0 13.7A4.4 4.4 0 0 1 42.7 19.8L41.0 18.2L39.2 16.8L37.2 15.6L35.0 14.8L32.8 14.2L30.4 13.9L28.1 13.9L25.7 14.2L23.4 14.8L21.2 15.7L19.1 16.9L17.2 18.4L15.5 20.1L14.0 22.1L12.7 24.2L11.8 26.5L11.1 28.9L10.8 31.3L10.7 33.8L11.0 36.3L11.7 38.8L12.6 41.2L13.8 43.4L15.4 45.5L17.2 47.3L19.2 49.0L21.5 50.3L23.9 51.4L26.4 52.1L29.0 52.5L31.7 52.6L34.4 52.4L37.1 51.7L39.6 50.8L42.1 49.5L44.4 48.0Z%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2211.5%22 fill=%22%23fff%22 stroke=%22%23000%22 stroke-width=%221.3%22/%3E%3Cg fill=%22none%22 stroke=%22%23d0202e%22%3E%3Cpath d=%22M25 24.4Q30.4 32 25 39.6M39 24.4Q33.6 32 39 39.6%22 stroke-width=%221.1%22/%3E%3Cpath d=%22M25 24.4Q30.4 32 25 39.6M39 24.4Q33.6 32 39 39.6%22 stroke-width=%224.4%22 stroke-dasharray=%221 2.2%22 stroke-dashoffset=%22-.9%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,800&family=Damion&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14181f);--ink:light-dark(#14213a,#eef1f6);--soft:light-dark(#56607a,#a5aec0);--line:light-dark(#dfe3ea,#323a48);--same:light-dark(#8a92a3,#7f899c);--up:light-dark(#257de0,#338ced);--down:light-dark(#d9541a,#e76624)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:960px;margin:auto;padding:24px 16px 40px}
+h1{font-size:clamp(26px,5vw,38px);font-weight:700;line-height:1.1;letter-spacing:-.025em;text-wrap:balance;margin:0 0 16px}
+.logo{--logo:light-dark(#000,#fff);color:var(--logo);font:400 clamp(34px,12.4vw,58px)/1 Damion,cursive;display:flex;align-items:baseline;white-space:nowrap;margin:0 0 28px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.logo svg{width:1.16em;height:1.2em;margin:0 -.13em 0 0;flex:none;position:relative;top:.15em}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:end}
+label{font-weight:500;flex:1 1 260px}
+input,button,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--same);border-radius:6px;min-height:44px;padding:8px 12px}
+input,select{display:block;width:100%;margin-top:4px}button{cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--up);outline-offset:2px}
+h2{font-size:24px;font-weight:700;line-height:1.2;letter-spacing:-.02em;margin:28px 0 4px}
+p{margin:0;color:var(--soft);max-width:70ch}#find{color:var(--ink)}
+.share{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px;margin:16px 0 14px}
+.share div{padding:11px 4px;text-align:center;white-space:nowrap;line-height:1.3;border-radius:5px;background:light-dark(#4b5876,#56637f);color:#fff;font-variant-numeric:tabular-nums}
+.share .m1,.r.m1{background:#e6b930;color:#14213a}.share .m2,.r.m2{background:#c5cbd5;color:#14213a}.share .m3,.r.m3{background:#cb8449;color:#14213a}
+.share b{display:block;font-size:17px;font-weight:700}.share small{font-size:13px}
+@media (max-width:700px){.share{grid-template-columns:repeat(var(--m),minmax(0,1fr))}.share div{padding:9px 1px}.share b{font-size:15px}.share small{font-size:11.5px;letter-spacing:-.01em}}
+@media (max-width:359px){.share{grid-template-columns:repeat(var(--s),minmax(0,1fr))}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px;margin:0 0 18px;padding:0;list-style:none;font-variant-numeric:tabular-nums}
+@media (min-width:700px){.cards{grid-template-columns:repeat(auto-fill,minmax(205px,1fr))}}
+.cards li{border:1px solid var(--line);border-radius:10px;padding:12px}.cards h3{margin:0;font-size:16px;font-weight:600}
+.big{font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.2}.thrown{color:var(--soft);font-size:13px}
+.cards dl{display:grid;grid-template-columns:1fr auto 38px;gap:5px 7px;align-items:center;margin:10px 0 0;font-size:14px;white-space:nowrap}
+.cards dt{color:var(--soft)}.cards dd{margin:0;text-align:right}.cards .r{text-align:center;border-radius:5px;font-size:13px;color:var(--soft)}.cards .r[class*=m]{font-weight:700;color:#14213a}
+@media (max-width:560px){.cards li{padding:11px 10px}.cards dl{grid-template-columns:1fr auto 32px;column-gap:4px;font-size:13px}.cards .r{font-size:12px}}
+.pick{gap:12px}.combo{position:relative;flex:2 1 300px;display:flex}.combo label{flex:1}
+select,#who{appearance:none;padding-right:38px;text-overflow:ellipsis;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%238a92a3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 5 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 13px center}
+#list{position:absolute;z-index:5;top:100%;left:0;right:0;margin:4px 0 0;padding:4px;list-style:none;max-height:min(340px,50vh);overflow-y:auto;overscroll-behavior:contain;background:var(--bg);border:1px solid var(--same);border-radius:8px;box-shadow:0 10px 28px #0003}
+#list li{display:flex;justify-content:space-between;gap:12px;padding:10px;border-radius:5px;cursor:pointer}#list li span{color:var(--soft)}
+#list li.at,#list li[role=option]:hover{background:var(--line)}#list li[aria-selected=true]{font-weight:600}#list li:not([role]){cursor:default;color:var(--soft)}
+#start{margin-top:20px}#pop{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+.tools{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:end;margin-top:12px}#count{padding-bottom:10px}
+.wrap{position:relative;overflow-x:auto;margin:12px 0;border-block:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line)}
+tbody tr:last-child>*{border-bottom:0}
+th{font-weight:600}th.t,td.t{text-align:left}thead th{padding:0}
+thead button{background:none;border:0;border-radius:0;width:100%;text-align:inherit;font-weight:600;padding:8px 10px;white-space:nowrap}
+thead button:focus-visible{outline-offset:-3px}
+thead button::after{position:absolute;margin-left:1px}
+th[aria-sort=ascending] button::after{content:"↑"}th[aria-sort=descending] button::after{content:"↓"}
+tbody th,thead th:first-child{position:sticky;left:0;background:var(--bg);font-weight:500}
+tbody button{background:none;border:0;border-radius:3px;min-height:0;padding:9px 10px;margin:-9px -10px;font-weight:500;text-align:left;white-space:inherit;text-decoration:underline;text-decoration-color:var(--same);text-decoration-thickness:1px;text-underline-offset:3px}
+tbody button:hover{text-decoration-color:currentColor;text-decoration-thickness:2px}tbody button:focus-visible{outline-offset:-4px}#name:focus{outline:0}#view{scroll-margin-top:8px}
+@media (max-width:560px){table{font-size:15px}tbody th{white-space:normal;min-width:112px;max-width:132px}th,td{padding:8px 6px}thead button{padding:8px 6px}}
+footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<div class="logo" role="img" aria-label="Cervelloni Swings"><svg viewBox="3 4 54 56" aria-hidden="true"><path fill="var(--logo)" d="M45.1 48.7L42.9 50.7L40.4 52.4L37.8 53.7L34.9 54.6L31.9 55.2L28.9 55.4L25.9 55.2L22.9 54.6L19.9 53.6L17.2 52.2L14.6 50.4L12.3 48.3L10.2 46.0L8.5 43.3L7.1 40.5L6.1 37.5L5.5 34.3L5.3 31.1L5.5 27.9L6.1 24.8L7.2 21.7L8.6 18.8L10.5 16.0L12.6 13.6L15.1 11.4L17.9 9.6L20.8 8.1L24.0 7.0L27.3 6.4L30.6 6.1L34.0 6.3L37.3 7.0L40.5 8.1L43.6 9.5L46.4 11.4L49.0 13.7A4.4 4.4 0 0 1 42.7 19.8L41.0 18.2L39.2 16.8L37.2 15.6L35.0 14.8L32.8 14.2L30.4 13.9L28.1 13.9L25.7 14.2L23.4 14.8L21.2 15.7L19.1 16.9L17.2 18.4L15.5 20.1L14.0 22.1L12.7 24.2L11.8 26.5L11.1 28.9L10.8 31.3L10.7 33.8L11.0 36.3L11.7 38.8L12.6 41.2L13.8 43.4L15.4 45.5L17.2 47.3L19.2 49.0L21.5 50.3L23.9 51.4L26.4 52.1L29.0 52.5L31.7 52.6L34.4 52.4L37.1 51.7L39.6 50.8L42.1 49.5L44.4 48.0Z"/><circle cx="32" cy="32" r="11.5" fill="#fff" stroke="var(--logo)" stroke-width="1.3"/><g fill="none" stroke="#d0202e"><path d="M25 24.4Q30.4 32 25 39.6M39 24.4Q33.6 32 39 39.6" stroke-width="1.1"/><path d="M25 24.4Q30.4 32 25 39.6M39 24.4Q33.6 32 39 39.6" stroke-width="4.4" stroke-dasharray="1 2.2" stroke-dashoffset="-.9"/></g></svg><span aria-hidden="true">ervelloni Swings</span></div>
+<h1>Share of Arsenal</h1>
+<div class="bar pick"><label for="team">Team<select id="team"><option value="">All teams</option></select></label>
+<div class="combo"><label for="who">Pitcher<input id="who" role="combobox" aria-expanded="false" aria-controls="list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Choose or search"></label><ul id="list" role="listbox" aria-label="Pitchers" hidden></ul></div></div>
+<p id="start" aria-live="polite">Loading…</p>
+<div id="view" hidden>
+<div class="bar" id="mode" role="group" aria-label="Pitches shown" style="margin-top:16px"><button type="button" data-m="all" aria-pressed="true">All pitches</button><button type="button" data-m="off" aria-pressed="false">Fastballs removed</button></div>
+<h2 id="name" tabindex="-1"></h2><p id="total"></p><p id="find" aria-live="polite"></p>
+<div class="share" id="share" role="img"></div><ul class="cards" id="cards"></ul>
+</div>
+<section aria-label="Pitch table" style="margin-top:36px">
+<div class="tools"><label for="q">Search the table<input id="q" type="search" autocomplete="off" placeholder="Pitcher, team or pitch"></label><p id="count" aria-live="polite"></p></div>
+<div class="wrap" tabindex="0" role="region" aria-label="Pitch table"><table><thead><tr id="cols"></tr></thead><tbody id="body"></tbody></table></div>
+<button type="button" id="more" hidden>Show 100 more</button></section>
+<footer><p>Data: <a href="https://baseballsavant.mlb.com">Baseball Savant</a>, 2026 MLB regular season.</p></footer>
+</main><script>
+{
+const $=i=>document.getElementById(i),K=['usage','whiff','hard','xba'],H=['Usage','Whiff','Hard-hit','xBA'];
+const TEAMS={ATH:'Athletics',ATL:'Atlanta Braves',AZ:'Arizona Diamondbacks',BAL:'Baltimore Orioles',BOS:'Boston Red Sox',CHC:'Chicago Cubs',CIN:'Cincinnati Reds',CLE:'Cleveland Guardians',COL:'Colorado Rockies',CWS:'Chicago White Sox',DET:'Detroit Tigers',HOU:'Houston Astros',KC:'Kansas City Royals',LAA:'Los Angeles Angels',LAD:'Los Angeles Dodgers',MIA:'Miami Marlins',MIL:'Milwaukee Brewers',MIN:'Minnesota Twins',NYM:'New York Mets',NYY:'New York Yankees',PHI:'Philadelphia Phillies',PIT:'Pittsburgh Pirates',SD:'San Diego Padres',SEA:'Seattle Mariners',SF:'San Francisco Giants',STL:'St. Louis Cardinals',TB:'Tampa Bay Rays',TEX:'Texas Rangers',TOR:'Toronto Blue Jays',WSH:'Washington Nationals'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const nm=s=>s.split(', ').reverse().join(' ');
+const short={'4-Seam Fastball':'Four-seam','Split-Finger':'Splitter','Knuckle Curve':'Knuckle curve'};
+let P=new Map(),cur=null,all=true;
+const FB=['4-Seam Fastball','Sinker','Cutter'];
+// place among the pitches shown; tied pitches share a place and the next one down takes the next medal
+const place=(R,k,p)=>{const v=q=>k=='usage'?-q.thrown:k=='whiff'?-q[k]:q[k];return{n:1+new Set(R.map(v).filter(x=>x<v(p))).size,tie:R.filter(q=>v(q)==v(p)).length>1}};
+const nth=o=>(o.tie?'T':'')+o.n+({1:'st',2:'nd',3:'rd'}[o.n%100>10&&o.n%100<14?0:o.n%10]||'th');
+const medal=n=>n<4?'m'+n:'';
+const rows=q=>all?q.all:q.all.filter(p=>!FB.includes(p.pitch));
+const csv=t=>{const [h,...r]=t.trim().split(/\r?\n/).map(l=>[...l.matchAll(/("([^"]*)"|[^,]*)(,|$)/g)].map(m=>m[2]??m[1]));return r.map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])))};
+const fmt=(k,v)=>k=='xba'?(+v).toFixed(3).replace(/^0/,''):(+v).toFixed(1)+'%';
+// perfect arsenal: every pitch shown ranks the same in usage and in all three stats
+const perfect=R=>R.length>1&&R.every(p=>K.slice(1).every(k=>place(R,k,p).n==place(R,'usage',p).n));
+let pop=null,seen='';
+function confetti(on){
+ pop?.remove();pop=null;if(!on||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const c=pop=document.createElement('canvas'),g=c.getContext('2d'),W=innerWidth,Hh=innerHeight,z=Math.min(devicePixelRatio||1,2),rnd=(a,b)=>a+Math.random()*(b-a);
+ c.id='pop';c.setAttribute('aria-hidden','true');c.width=W*z;c.height=Hh*z;g.scale(z,z);document.body.append(c);
+ const colors=['#e6b930','#c5cbd5','#cb8449','#d0202e','#257de0'];let bits=null,last=0,t=0;
+ const step=now=>{
+  if(pop!=c)return;
+  if(!bits){ // measured on the first frame, after the page has scrolled to the chart
+   const b=$('share').getBoundingClientRect(),y=Math.min(Math.max(b.top+b.height/2,Hh*.3),Hh*.8),v=Math.min(1,.55+W/2000);last=now;
+   bits=Array.from({length:W<560?110:180},(_,i)=>{const side=i%2,a=(side?-1:1)*rnd(.1,.95),s=rnd(420,1050)*v;
+    return{x:side?b.right:b.left,y,vx:Math.sin(a)*s,vy:-Math.cos(a)*s,w:rnd(6,11),h:rnd(4,8),r:rnd(0,6.3),vr:rnd(-9,9),f:rnd(0,6.3),c:colors[i%5]}});
+  }
+  const d=Math.min((now-last)/1000,.04);last=now;t+=d;
+  if(t>2.8){c.remove();pop=null;return}
+  g.clearRect(0,0,W,Hh);g.globalAlpha=Math.min(1,(2.8-t)/.7);
+  for(const b of bits){b.vx*=1-1.1*d;b.vy=b.vy*(1-1.1*d)+900*d;b.x+=b.vx*d;b.y+=b.vy*d;b.r+=b.vr*d;b.f+=8*d;
+   g.save();g.translate(b.x,b.y);g.rotate(b.r);g.scale(1,Math.cos(b.f));g.fillStyle=b.c;g.fillRect(-b.w/2,-b.h/2,b.w,b.h);g.restore()}
+  requestAnimationFrame(step)};
+ requestAnimationFrame(step);
+}
+function draw(){
+ const A=[...cur.rows].sort((a,b)=>b.thrown-a.thrown),show2=A.length>1;$('share').hidden=$('cards').hidden=!show2;if(!show2)return;
+ // even sections; past five pitches (four on the smallest phones) they split over two rows
+ const n=A.length;$('share').style.cssText=`--n:${n};--m:${n>5?Math.ceil(n/2):n};--s:${n>4?Math.ceil(n/2):n}`;
+ $('share').innerHTML=A.map(p=>`<div class="${medal(place(A,'usage',p).n)}"><b>${fmt('usage',p.usage)}</b><small>${esc(short[p.pitch]||p.pitch)}</small></div>`).join('');
+ $('share').setAttribute('aria-label','Usage: '+A.map(p=>`${short[p.pitch]||p.pitch} ${fmt('usage',p.usage)}`).join(', '));
+ $('cards').innerHTML=A.map(p=>`<li><h3>${esc(short[p.pitch]||p.pitch)}</h3><div class="big">${fmt('usage',p.usage)}</div><div class="thrown">${(+p.thrown).toLocaleString('en-US')} thrown</div><dl>${K.slice(1).map((k,i)=>{const o=place(A,k,p);return `<dt>${H[i+1]}</dt><dd>${fmt(k,p[k])}</dd><dd class="r ${medal(o.n)}">${nth(o)}</dd>`}).join('')}</dl></li>`).join('');
+}
+function show(id,push){
+ const q=P.get(id);if(!q)return;const view=id+all,fresh=view!=seen;seen=view;cur=q;$('view').hidden=false;$('start').hidden=true;if($('team').value&&$('team').value!=q.team)$('team').value=q.team;q.rows=rows(q);$('who').value=q.label;$('name').textContent=nm(q.pitcher)+', '+q.team;$('total').textContent=(+q.all[0].total).toLocaleString('en-US')+' pitches thrown in 2026.';
+ const A=q.rows;
+ $('find').textContent=A.length<2?'Fewer than two pitches without fastballs.':'';
+ if(push)location.hash='p-'+id;draw();if(fresh)confetti(perfect(q.rows));
+}
+const fromHash=()=>P.get(location.hash.slice(3))?location.hash.slice(3):null;
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+// picker: a team dropdown that narrows a searchable pitcher dropdown
+const W=$('who'),U=$('list');let hits=[],at_=-1;
+const START='Choose a team or pick a pitcher from the list.';
+function reset(){cur=null;seen='';confetti(false);W.value='';$('view').hidden=true;$('start').hidden=false;const t=$('team').value;
+ $('start').textContent=t?`Now pick a ${TEAMS[t]||t} pitcher.`:START}
+function open_(typed){
+ const t=$('team').value,w=typed?fold(W.value).split(/\s+/).filter(Boolean):[];
+ hits=[...P.values()].filter(q=>(!t||q.team==t)&&w.every(x=>q.find.includes(x)));
+ U.innerHTML=hits.map((q,i)=>`<li role="option" id="o${i}" data-i="${i}" aria-selected="${q==cur}">${esc(nm(q.pitcher))}<span>${esc(q.team)}</span></li>`).join('')||`<li>No ${t?esc(TEAMS[t]||t)+' ':''}pitcher matches that search.</li>`;
+ U.hidden=false;W.setAttribute('aria-expanded','true');U.scrollTop=0;go(typed&&w.length&&hits.length?0:hits.indexOf(cur));
+}
+function close_(){U.hidden=true;W.setAttribute('aria-expanded','false');W.removeAttribute('aria-activedescendant');at_=-1}
+function go(i){U.querySelector('.at')?.classList.remove('at');at_=i;const o=$('o'+i);if(!o){W.removeAttribute('aria-activedescendant');return}
+ o.classList.add('at');W.setAttribute('aria-activedescendant',o.id);
+ if(o.offsetTop<U.scrollTop)U.scrollTop=o.offsetTop-4;else if(o.offsetTop+o.offsetHeight>U.scrollTop+U.clientHeight)U.scrollTop=o.offsetTop+o.offsetHeight-U.clientHeight+4}
+function choose(q){close_();if(q)show(q.id,1)}
+W.addEventListener('focus',()=>{W.select();open_()});
+W.addEventListener('click',()=>{if(U.hidden)open_()});
+W.addEventListener('input',()=>open_(true));
+W.addEventListener('blur',()=>{close_();W.value=cur?cur.label:''});
+W.addEventListener('keydown',e=>{const k=e.key;
+ if(k=='ArrowDown'||k=='ArrowUp'){e.preventDefault();if(U.hidden)open_();else if(hits.length)go(k=='ArrowDown'?(at_+1)%hits.length:at_<1?hits.length-1:at_-1)}
+ else if(k=='Enter'&&!U.hidden){e.preventDefault();if(hits[at_])choose(hits[at_])}
+ else if(k=='Escape')close_()});
+U.addEventListener('mousedown',e=>e.preventDefault());// keeps the list open while it is clicked
+U.addEventListener('click',e=>{const o=e.target.closest('[role=option]');if(o){choose(hits[o.dataset.i]);W.blur()}});
+$('team').addEventListener('change',()=>{const t=$('team').value;if(!cur||(t&&cur.team!=t)){reset();history.replaceState(null,'',location.pathname+location.search)}});
+addEventListener('hashchange',()=>{const i=fromHash();if(!i){$('team').value='';reset()}else if(i!=cur?.id)show(i)});
+// table: search and sort over the same rows
+const C=[['pitcher','Pitcher',1],['team','Team',1],['pitch','Pitch',1],['thrown','Thrown'],['usage','Usage'],['whiff','Whiff'],['hard','Hard-hit'],['xba','xBA']];
+function table(D){
+ let by='thrown',dir=-1,lim=100;
+ D.forEach(r=>{r.thrown=+r.thrown;r.find=fold([nm(r.pitcher),r.pitcher,r.team,r.pitch,short[r.pitch]||''].join(' '))});
+ $('cols').innerHTML=C.map(([k,h,t])=>`<th scope="col"${t?' class="t"':''}><button type="button" data-k="${k}">${h}</button></th>`).join('');
+ const paint=()=>{
+  const w=fold($('q').value).split(/\s+/).filter(Boolean),R=D.filter(r=>w.every(x=>r.find.includes(x)));
+  const text=C.find(c=>c[0]==by)[2];
+  R.sort((a,b)=>dir*(text?a[by].localeCompare(b[by],'en'):a[by]-b[by])||a.pitcher.localeCompare(b.pitcher,'en')||b.thrown-a.thrown);
+  $('body').innerHTML=R.slice(0,lim).map(r=>`<tr><th scope="row" class="t"><button type="button" data-id="${esc(r.id)}">${esc(nm(r.pitcher))}</button></th><td class="t">${esc(r.team)}</td><td class="t">${esc(short[r.pitch]||r.pitch)}</td><td>${r.thrown.toLocaleString('en-US')}</td>${K.map(k=>`<td>${fmt(k,r[k])}</td>`).join('')}</tr>`).join('');
+  $('count').textContent=R.length?`Showing ${Math.min(lim,R.length).toLocaleString('en-US')} of ${R.length.toLocaleString('en-US')}`:'Nothing matches that search.';
+  $('more').hidden=R.length<=lim;
+  document.querySelectorAll('#cols th').forEach(h=>h.firstChild.dataset.k==by?h.setAttribute('aria-sort',dir>0?'ascending':'descending'):h.removeAttribute('aria-sort'));
+ };
+ // first tap: A to Z for names, highest first for numbers
+ $('cols').addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.k;if(!k)return;dir=k==by?-dir:C.find(c=>c[0]==k)[2]?1:-1;by=k;lim=100;paint()});
+ $('q').addEventListener('input',()=>{lim=100;paint()});
+ $('body').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(b.dataset.id,1);$('name').focus({preventScroll:true});
+  $('view').scrollIntoView()});
+ $('more').addEventListener('click',()=>{lim+=100;paint()});
+ paint();
+}
+fetch('data.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{
+ for(const r of csv(t)){K.forEach(k=>r[k]=+r[k]);if(!P.has(r.id))P.set(r.id,{id:r.id,pitcher:r.pitcher,team:r.team,label:nm(r.pitcher)+' ('+r.team+')',all:[],rows:[]});P.get(r.id).all.push(r)}
+ const a=[...P.values()];a.forEach(q=>q.find=fold([nm(q.pitcher),q.team,TEAMS[q.team]||''].join(' ')));
+ $('team').insertAdjacentHTML('beforeend',[...new Set(a.map(q=>q.team))].map(t=>[t,TEAMS[t]||t]).sort((x,y)=>x[1].localeCompare(y[1],'en')).map(([t,n])=>`<option value="${esc(t)}">${esc(n)}</option>`).join(''));
+ $('mode').addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;all=b.dataset.m=='all';document.querySelectorAll('#mode button').forEach(x=>x.setAttribute('aria-pressed',x==b));show(cur.id)});
+ fromHash()?show(fromHash()):reset();table(a.flatMap(q=>q.all));
+}).catch(()=>{$('start').textContent="The rankings didn't load. Reload the page to try again."});
+}
+</script></body></html>
